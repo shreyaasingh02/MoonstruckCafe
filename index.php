@@ -1,7 +1,6 @@
 <?php include 'includes/header.php'; ?>
 
 <style>
-/* 🌙 RESET */
 * {
     margin: 0;
     padding: 0;
