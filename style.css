@@ -1,0 +1,33 @@
+
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Body and background */
+body {
+    background-color: #fff8f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container for spacing */
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* -----------------------------
+   Main Content
+----------------------------- */
+main.container {
+  flex: 1;
+  padding: 50px 0;
+}
+
+
+
+
