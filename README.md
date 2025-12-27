@@ -1,0 +1,1 @@
+# A modern café website with a clean UI and database integration, designed to deliver a smooth and engaging user experience while managing real-time content efficiently.
